@@ -9,6 +9,3 @@ Users will be able to leave reviews on other user's profiles detailing their exp
 
 ## Reactions / Tags
 Users will be able to quickly click on a tag on any review that will quickly express if they found the review helpful or detrimental to ascertaining the nature of the player in question.
-
-## Login / Signup
-Users will be asked to login or signup for an account before being allowed to create a review or leave tags on reviews. They may, however, browse other user profiles.
