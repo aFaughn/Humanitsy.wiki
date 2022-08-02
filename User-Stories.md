@@ -18,7 +18,7 @@ When a player wishes to share their experience with another player, they will be
 As a user, I want to be able to directly message other players about topics pertaining to our match or discuss our opinions on other players or the game itself so that I may feel a sense of community while using the app.
 
 ## Acceptance Criteria
-When a player wishes to directly message another player, they may do so by navigating to that user's profile and clicking a link / button that will open a window with a text field so that they may directly communicate with eachother.
+When a player wishes to directly message another player, they may do so by navigating to that user's profile and clicking a link / button that will open a window with a text field so that they may directly communicate with each other.
 # Search
 ## User Story
 As a user, when I'm leaving a review for a player I engaged with, I want to be able to quickly type the beginning of a player's name and select it from a dropdown so that I don't have to memorize every detail of a player's name.
