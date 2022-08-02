@@ -9,3 +9,6 @@ Users will be able to leave reviews on other user's profiles detailing their exp
 
 ## Reactions / Tags
 Users will be able to quickly click on a tag on any review that will quickly express if they found the review helpful or detrimental to ascertaining the nature of the player in question.
+
+## Direct Messaging (DM)
+Users will be able to start a direct message conversation with another player by navigating to that player's profile page and clicking a button that will open a chat window between them. past messages will be save and will repopulate the chat window after it has been closed. Users may edit or delete messages they have sent.
