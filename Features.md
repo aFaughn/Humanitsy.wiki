@@ -1,14 +1,12 @@
-## User Profile
-The User Profile will be a hub of all relevant information about the respective players etiquette and playstyle when interacting in matches. Information such as average score, their preferred role (Killer or Survivor) their preferred Killer and Survivor, and other pertinent information will be displayed here. As well as a list of reviews they have received.
+## Products (MVP 1)
+Users will be able to create pages for products that they sell. They must include a name and a type of product, and are able to provide further details about the product that will be displayed on a dedicated product page.
 
-## Direct Messaging (DM)
-Users will be able to start a direct message conversation with another player by navigating to that player's profile page and clicking a button that will open a chat window between them. past messages will be save and will repopulate the chat window after it has been closed. Users may edit or delete messages they have sent.
+## Reviews (MVP 2)
+Users will be able to leave reviews on products to warn or recommend others to the item sold by their respective merchant. They will be able to assign an overall score and leave a review body of text.
 
-## Reviews
-Users will be able to leave reviews on other user's profiles detailing their experience with that player and any other pertinent information regarding the match that they played together. Users can also edit or delete reviews they have left.
+## Cart (Bonus 1)
+Users will be able to add multiple items to their cart so they may checkout multiple items at once or save items they want and continue to browse the site.
 
-## Search
-The search bar will allow users to find each other more fluidly by autocompleting to the closest match found as the user types and providing a quick link to that user's profile.
+## Search (Bonus 2)
+The search bar will allow users to find their desired products more easily by filtering by weapon type or weapon name.
 
-## Reactions / Tags
-Users will be able to quickly click on a tag on any review that will quickly express if they found the review helpful or detrimental to ascertaining the nature of the player in question.
