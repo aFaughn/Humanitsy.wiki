@@ -1,34 +1,28 @@
-# User Profile 
+# Products
 
 ## User Story
-As a user, I want to be able to view my profile and other people's profiles so that I can at a glance learn what kind of player my teammate / opposition is, and how I myself am performing amongst my peers.
+As a seller, I want to be able to create a page to display my product attractively and provide details to my potential customers about what kind of product I am offering as well as any other pertinent information.
 
 ## Acceptance Criteria
-When a user wishes to know how they or another player are generally perceived, they may navigate to their or another players profile page and will be able to view aggregate as well as specific reviews and ratings on their gameplay from other users.
+When a user wishes to display a product for sale, they will be able to do so by navigating to a form to supply the basic information about their product so that potential customers can find them easily and make informed decisions on their purchase.
 
 # Reviews
 ## User Story  
-As a user, I want to be able to leave a review of my experience with another player so that I can share with other players my experiences and they can make informed decisions in their gameplay.
+As a user, I want to be able to leave a review of my experience with a product so that I may warn or recommend other customers of a product. I want to be able to assign a score so that other users can make informed decisions at a glance.
 
 ## Acceptance Criteria
-When a player wishes to share their experience with another player, they will be able to then either make a review and search for that player's name in the form, OR they may navigate to that players profile page and leave a review by clicking a 'leave review' button.
+When a user wants to share their experience, they will be able to navigate to a product's page and click a 'leave a review' button so that they may share their experience with other users.
 
-# Direct Messaging
-## User Story
-As a user, I want to be able to directly message other players about topics pertaining to our match or discuss our opinions on other players or the game itself so that I may feel a sense of community while using the app.
-
-## Acceptance Criteria
-When a player wishes to directly message another player, they may do so by navigating to that user's profile and clicking a link / button that will open a window with a text field so that they may directly communicate with each other.
 # Search
 ## User Story
-As a user, when I'm leaving a review for a player I engaged with, I want to be able to quickly type the beginning of a player's name and select it from a dropdown so that I don't have to memorize every detail of a player's name.
+As a user, I want to be able to quickly find the type of product I am looking for and to not have to sift through every product on the site.
 
 ## Acceptance Criteria
-When a player wants to find a specific player they will be able to type the first few characters of that players name and will be met with a dynamic list of player names to select from for quick and easy navigation.
+When a user wishes to find a specific type of item, they may utilize the search bar and search by name or weapon type so that they may find their desired product more fluidly.
 
-# Reactions / Tags
+# Cart
 ## User Story
-As a user, I want to quickly add a tag to another player's review so that I can quickly, concise, and accurately express my thoughts / opinion on the respective users review.
+As a user, I want to be able to quickly save an item that I wish to purchase to a list somewhere where I can quickly review all the items I wish to purchase. I also want to be able to leave and come back later to see what I was planning on purchasing before I left.
 
 ## Acceptance Criteria
-When a player views a review that they have an opinion about, they may click one of three possible 'reaction' buttons. [Helpful, Salty, Funny] so that reviews that players find very helpful or not so helpful may be quickly determined by a glance at the reactions.
+When a user wants to save items they wish to purchase, they will be able to click a button that will add the respective product to their cart. If they leave and come back, the items within the cart will persist so that the user does not have to navigate the site looking for their desired products again.
